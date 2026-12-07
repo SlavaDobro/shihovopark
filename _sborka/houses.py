@@ -314,6 +314,10 @@ DOM_JS = r'''
       }
     }
     book.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    /* если плавная прокрутка не довела до блока (фоновая вкладка, медленное устройство) — переходим сразу */
+    setTimeout(function(){
+      if (Math.abs(book.getBoundingClientRect().top) > 120) book.scrollIntoView({ block: 'start' });
+    }, 1300);
   });
 
   /* Карусели: точки + стрелки (на телефоне) */

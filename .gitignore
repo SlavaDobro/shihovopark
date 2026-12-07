@@ -1,0 +1,5 @@
+# локальный предпросмотр версии для Битрикса
+bitrix/_preview/
+# картинки для первичного наполнения: собираются из services/arenda/img скриптами из _sborka
+bitrix/local/arenda/install/img/
+_sborka/bitrix_photos/
